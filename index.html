@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Partidas Hankeadas</title>
+    <link rel="stylesheet" href="src/style.css">
+    
+</head>
+<body>
+    <header>
+        <h1>Seu Herói está em qual nível?</h1>
+    </header>
+
+    <main>
+    
+        <label>Nome do Herói
+            <input id="heroName" type="text" required aria-required="true">
+        </label>
+    
+        <label>Vitórias
+            <input id="victories" type="number" required aria-required="true">
+        </label>
+
+        <label>Derrotas
+            <input id="defeats" type="number" required aria-required="true">
+        </label>
+
+
+        <button onclick="comparison()" type="submit" id="enviar">Descubra</button>
+
+        <button onclick="deleteMessage()" type="submit" id="limpar">Limpar</button>
+        
+        <p id="message"></p>
+
+    </main>
+    
+    <script src="desafio.js"></script>
+</body>
+</html>
